@@ -1,0 +1,95 @@
+:host {
+  display: block;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff5f7;
+  min-height: 100vh;
+  padding: 40px;
+  color: #5a4a4d;
+}
+
+p {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ff85a1;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px #ffe3e9;
+}
+
+
+input {
+  padding: 12px 20px;
+  margin: 10px 5px;
+  border: 2px solid #ffcad4;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+input:focus {
+  border-color: #ff85a1;
+  box-shadow: 0 0 10px rgba(255, 133, 161, 0.2);
+}
+
+
+button {
+  background-color: #ff85a1;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, background-color 0.3s;
+  box-shadow: 0 4px 15px rgba(255, 133, 161, 0.3);
+}
+
+button:hover {
+  background-color: #f77090;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+
+h3 {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 8px solid #ffcad4;
+}
+
+h3 b {
+  font-weight: 500;
+  color: #7a6367;
+  margin: 0 10px;
+}
+
+
+h3 button {
+  background-color: #ffccd5;
+  color: #d64d6b;
+  font-size: 0.8rem;
+  padding: 8px 15px;
+  box-shadow: none;
+}
+
+h3 button:hover {
+  background-color: #ffb3c1;
+  color: white;
+}
+
+
+p:last-of-type {
+  font-size: 1.2rem;
+  color: #b5a2a5;
+  font-style: italic;
+}

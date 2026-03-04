@@ -1,0 +1,51 @@
+<div class="container">
+  <p class="app-title">✨ My Aesthetic Library ✨</p>
+
+  <div class="input-card">
+    <h3>
+      {{ isEditMode ? '📝 Edit Your Creation' : '➕ Add a New Gem' }}
+    </h3>
+
+    <div class="input-field">
+      <span class="input-icon">📚</span>
+      <input id="newBook" placeholder="Title of the book">
+    </div>
+
+    <div class="input-field">
+      <span class="input-icon">✏️</span>
+      <input id="newDesc" placeholder="Describe it here...">
+    </div>
+
+    <div class="input-field">
+      <span class="input-icon">₱</span>
+      <input id="newPrice" placeholder="Price (e.g. 150)">
+    </div>
+
+    <div class="button-group">
+      <button class="add-btn" (click)='addOrUpdateBook()'>
+        {{ isEditMode ? 'Update Book' : 'Add Book ✨' }}
+      </button>
+      <button *ngIf="isEditMode" class="cancel-btn" (click)="cancelEdit()">Cancel</button>
+    </div>
+  </div>
+
+  <div class="book-list">
+    @for (book of books; track book.id) {
+      <div class="book-card">
+        <div class="book-info">
+          <h3>📖 {{ book.title }}</h3>
+          <p class="desc">✏️ {{ book.desc }}</p>
+          <span class="price">💎 ₱{{ book.price }}</span>
+        </div>
+        <div class="action-btns">
+          <button class="edit-btn" (click)="editBook(book)">📝 Edit</button>
+          <button class="delete-btn" (click)="deleteBook(book.id)">🗑️ Delete</button>
+        </div>
+      </div>
+    } @empty {
+      <p class="empty-msg">No books available yet. Time to sprinkle some magic! ✨</p>
+    }
+  </div>
+</div>
+
+<router-outlet />
